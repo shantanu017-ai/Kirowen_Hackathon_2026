@@ -1,0 +1,5 @@
+{
+  "event": "file:save",
+  "run": "pnpm -r typecheck && pnpm -r lint",
+  "description": "Typecheck and lint all packages on every file save"
+}

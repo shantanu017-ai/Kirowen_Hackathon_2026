@@ -1,0 +1,16 @@
+{
+    "name":  "necrolink",
+    "private":  true,
+    "version":  "1.0.0",
+    "scripts":  {
+                    "dev":  "concurrently \"pnpm --filter @necrolink/server dev\" \"pnpm --filter @necrolink/client dev\"",
+                    "build":  "pnpm --filter @necrolink/shared build \u0026\u0026 pnpm --filter @necrolink/server build \u0026\u0026 pnpm --filter @necrolink/client build",
+                    "typecheck":  "pnpm -r typecheck",
+                    "lint":  "pnpm -r lint",
+                    "test":  "pnpm -r test"
+                },
+    "devDependencies":  {
+                            "concurrently":  "^8.2.2",
+                            "typescript":  "^5.4.5"
+                        }
+}

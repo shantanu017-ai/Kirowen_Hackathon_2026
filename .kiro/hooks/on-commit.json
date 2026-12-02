@@ -1,0 +1,5 @@
+{
+  "event": "git:pre-commit",
+  "run": "pnpm test",
+  "description": "Run full test suite before each commit"
+}

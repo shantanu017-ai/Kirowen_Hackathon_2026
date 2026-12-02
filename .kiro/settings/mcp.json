@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wayback": {
+      "command": "node",
+      "args": ["packages/server/dist/mcp/waybackServer.js"],
+      "transport": "stdio",
+      "description": "Exposes wayback_check and wayback_fetch_text tools for the Archivist agent"
+    }
+  }
+}
